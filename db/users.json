@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Admin User",
     "email": "admin@example.com",
-    "password": "admin123",
+    "password": "$2a$12$JjrcS4.c78Bd1INzWgtVFufxiDGS2pkoTE1fBrE.3eiBkrAF4jQoW",
     "role": "admin",
     "favorites": [],
     "createdAt": "2024-01-01T00:00:00.000Z",
@@ -13,9 +13,12 @@
     "id": 2,
     "name": "John Doe",
     "email": "john@example.com",
-    "password": "user123",
+    "password": "$2a$12$Ezmm41l2iGeexYKg0.ez2eNR.4GUQ84fRc7Vbhj9kxNlmKy1UldSa",
     "role": "user",
-    "favorites": [1, 3],
+    "favorites": [
+      1,
+      3
+    ],
     "createdAt": "2024-01-02T00:00:00.000Z",
     "updatedAt": "2024-01-02T00:00:00.000Z"
   },
@@ -23,9 +26,11 @@
     "id": 3,
     "name": "Jane Smith",
     "email": "jane@example.com",
-    "password": "user123",
+    "password": "$2a$12$6jzgJMspTP89c9Nxt.uJQOOLaELwIRCN5.fzYB5xBK/waM7GaXFHS",
     "role": "user",
-    "favorites": [2],
+    "favorites": [
+      2
+    ],
     "createdAt": "2024-01-03T00:00:00.000Z",
     "updatedAt": "2024-01-03T00:00:00.000Z"
   },
@@ -33,7 +38,7 @@
     "id": 4,
     "name": "Mike Johnson",
     "email": "mike@example.com",
-    "password": "user123",
+    "password": "$2a$12$RjqaJV8SAHTMTEpsTs3RZe0rJMmxBkUS5lD0TcVQ7dEhZr/roEsMC",
     "role": "user",
     "favorites": [],
     "createdAt": "2024-01-04T00:00:00.000Z",

@@ -1,7 +1,8 @@
 const { readDB, writeDB } = require('../utils/db');
 const jwt = require('jsonwebtoken');
+const bcrypt = require('bcryptjs');
 
-exports.signup = (req, res) => {
+exports.signup = async (req, res) => {
   try {
     const users = readDB('users');
     const { name, email, password } = req.body;
@@ -11,15 +12,23 @@ exports.signup = (req, res) => {
       return res.status(400).json({ error: 'All fields required' });
     }
     
+    if (password.length < 6) {
+      return res.status(400).json({ error: 'Password must be at least 6 characters long' });
+    }
+    
     if (users.find(u => u.email === email)) {
       return res.status(400).json({ error: 'User already exists' });
     }
+    
+    // Hash password securely
+    const saltRounds = 12;
+    const hashedPassword = await bcrypt.hash(password, saltRounds);
     
     const user = { 
       id: users.length + 1, 
       name, 
       email, 
-      password, // In production, hash this!
+      password: hashedPassword,
       role: 'user',
       createdAt: new Date().toISOString()
     };
@@ -38,7 +47,7 @@ exports.signup = (req, res) => {
   }
 };
 
-exports.login = (req, res) => {
+exports.login = async (req, res) => {
   try {
     const users = readDB('users');
     const { email, password } = req.body;
@@ -47,8 +56,14 @@ exports.login = (req, res) => {
       return res.status(400).json({ error: 'Email and password required' });
     }
     
-    const user = users.find(u => u.email === email && u.password === password);
+    const user = users.find(u => u.email === email);
     if (!user) {
+      return res.status(401).json({ error: 'Invalid credentials' });
+    }
+    
+    // Compare password with hashed version
+    const isValidPassword = await bcrypt.compare(password, user.password);
+    if (!isValidPassword) {
       return res.status(401).json({ error: 'Invalid credentials' });
     }
     

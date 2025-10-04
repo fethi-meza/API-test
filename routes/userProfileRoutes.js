@@ -3,7 +3,7 @@ const router = express.Router();
 const userProfileController = require('../controllers/userProfileController');
 const authMiddleware = require('../middleware/authMiddleware');
 const { validateProfileUpdate, validatePasswordChange, validateReview } = require('../middleware/validation');
-const { rateLimiters } = require('../middleware/rateLimit');
+const { rateLimiters } = require('../utils/rateLimit');
 
 // User profile management
 router.put('/profile', authMiddleware, validateProfileUpdate, userProfileController.updateProfile);

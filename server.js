@@ -2,8 +2,9 @@
 require('dotenv').config();
 
 const express = require('express');
+const cors = require('cors');
 const app = express();
-const { rateLimiters } = require('./middleware/rateLimit');
+const { rateLimiters } = require('./utils/rateLimit');
 const authRoutes = require('./routes/authRoutes');
 const userRoutes = require('./routes/userRoutes');
 const userProfileRoutes = require('./routes/userProfileRoutes');
@@ -14,6 +15,14 @@ const dashboardRoutes = require('./routes/dashboardRoutes');
 
 // Trust proxy for accurate IP addresses (if behind proxy/load balancer)
 app.set('trust proxy', 1);
+
+// CORS configuration
+app.use(cors({
+  origin: process.env.FRONTEND_URL || ['http://localhost:3000', 'http://localhost:3001', 'http://127.0.0.1:3000'],
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With']
+}));
 
 // Basic middleware
 app.use(express.json({ limit: '10mb' }));
