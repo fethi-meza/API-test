@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "price": 999,
+    "category": "Electronics",
+    "location": "New York Store",
+    "description": "Latest Apple iPhone with advanced camera system and A17 chip",
+    "stock": 50,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24",
+    "price": 899,
+    "category": "Electronics",
+    "location": "Los Angeles Store",
+    "description": "Premium Samsung smartphone with AI photography features",
+    "stock": 30,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript: The Complete Guide",
+    "price": 45,
+    "category": "Books",
+    "location": "New York Store",
+    "description": "Comprehensive guide to JavaScript programming for beginners and experts",
+    "stock": 100,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Nike Air Max Sneakers",
+    "price": 120,
+    "category": "Clothing",
+    "location": "Chicago Store",
+    "description": "Comfortable running shoes with Air Max cushioning technology",
+    "stock": 75,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "MacBook Pro 16-inch",
+    "price": 2499,
+    "category": "Electronics",
+    "location": "Los Angeles Store",
+    "description": "Professional laptop with M3 chip, perfect for developers and creators",
+    "stock": 15,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Yoga Mat Premium",
+    "price": 35,
+    "category": "Sports & Fitness",
+    "location": "Miami Store",
+    "description": "Non-slip yoga mat with extra cushioning for comfort",
+    "stock": 200,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "Coffee Table Modern",
+    "price": 299,
+    "category": "Home & Garden",
+    "location": "Chicago Store",
+    "description": "Sleek modern coffee table with glass top and wooden legs",
+    "stock": 25,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "Wireless Headphones",
+    "price": 199,
+    "category": "Electronics",
+    "location": "Online Warehouse",
+    "description": "High-quality wireless headphones with noise cancellation",
+    "stock": 80,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "name": "React Development Book",
+    "price": 39,
+    "category": "Books",
+    "location": "New York Store",
+    "description": "Learn React development from basics to advanced concepts",
+    "stock": 60,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "name": "Gaming Chair",
+    "price": 350,
+    "category": "Home & Garden",
+    "location": "Los Angeles Store",
+    "description": "Ergonomic gaming chair with lumbar support and RGB lighting",
+    "stock": 20,
+    "createdBy": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+]
